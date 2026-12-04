@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [versionize](https://github.com/versionize/versionize) for commit guidelines.
 
+<a name="4.0.1"></a>
+## [4.0.1](https://www.github.com/JaCraig/Environs/releases/tag/v4.0.1) (2026-12-04)
+
+### Bug Fixes
+
+* Bump the dependencies group with 1 update ([8e2ef41](https://www.github.com/JaCraig/Environs/commit/8e2ef41e24db6a6912520eebe718a02846ac89ef))
+
+### Other
+
+* Merge pull request #151 from JaCraig/dependabot/nuget/dot-config/dependencies-e4a59442af ([4234f92](https://www.github.com/JaCraig/Environs/commit/4234f92d8b078d6d85d90ad93f28387aa0812f5a))
+* Change Dependabot workflow trigger to pull_request ([21dd492](https://www.github.com/JaCraig/Environs/commit/21dd492ee84e227ba8f1f84d9eeb1d45852000d2))
+
 <a name="4.0.0"></a>
 ## [4.0.0](https://www.github.com/JaCraig/Environs/releases/tag/v4.0.0) (2026-11-13)
 
